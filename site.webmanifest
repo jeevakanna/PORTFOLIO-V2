@@ -1,0 +1,17 @@
+{
+  "name": "Jeeva Kanna – Portfolio",
+  "short_name": "Jeeva Kanna",
+  "description": "Business Analyst in FinTech, Product & AI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#181a1d",
+  "theme_color": "#181a1d",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
